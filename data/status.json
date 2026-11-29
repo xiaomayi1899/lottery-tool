@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-11-29T08:25:33+00:00",
+ "updatedAt": "2026-11-29T17:30:39+00:00",
  "ssq": {
-  "count": 1017,
-  "last": "2026-11-26"
+  "count": 1018,
+  "last": "2026-11-29"
  },
  "dlt": {
   "count": 1018,
   "last": "2026-11-28"
  },
  "jingcai": {
-  "count": 25,
+  "count": 6,
   "sources": {
-   "official": "okooo-fallback(25)",
+   "official": "okooo-fallback(6)",
    "okooo_list": "ok",
-   "okooo_peilv": "ok(15)",
-   "okooo_zhishu": "ok(27)",
+   "okooo_peilv": "fail",
+   "okooo_zhishu": "fail",
    "okooo_custom": "fail"
   },
-  "generatedAt": "2026-11-29T08:25:33+00:00"
+  "generatedAt": "2026-11-29T17:30:39+00:00"
  }
 }
